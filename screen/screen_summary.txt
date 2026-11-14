@@ -1,0 +1,12 @@
+Output of the automated screen (rngdetect 0.1.0, analysed 2026-11-13T17:10:49+00:00) for this paper, copied from forensic_review_rng/.
+
+input 10.1038--s41467-025-63957-3.xml: 0 sequences of 8 or more values tested; 0 hits
+input supplementary/41467_2025_63957_MOESM12_ESM.xlsx: 5590 sequences of 8 or more values tested; 6 hits
+findings filed: 1
+finding: "41467_2025_63957_MOESM12_ESM.xlsx sheet Sup11a, columns 'x', 'predicted', 'parallel_upper', 'parallel_lower' and 2 more, cells A2:A1001"; generator r_mt:normal:even, seed 123, n_values 6000, n_blocks 6, tier 1
+  block F1B1: r_mt:normal:even seed 123 offset 0 n 1000 value = 1000.0 + 300.0 * draw
+  block F1B2: r_mt:normal:even seed 123 offset 0 n 1000 value = 1512.5581184499342 + 473.5505377484615 * draw
+  block F1B3: r_mt:normal:even seed 123 offset 0 n 1000 value = 1654.2450334189293 + 473.5505377484615 * draw
+  block F1B4: r_mt:normal:even seed 123 offset 0 n 1000 value = 1370.8712034809394 + 473.5505377484614 * draw
+  block F1B5: r_mt:normal:even seed 123 offset 0 n 1000 value = 945.8104585739536 + 473.5505377484615 * draw
+  block F1B6: r_mt:normal:even seed 123 offset 0 n 1000 value = 2079.3057783259146 + 473.5505377484614 * draw
