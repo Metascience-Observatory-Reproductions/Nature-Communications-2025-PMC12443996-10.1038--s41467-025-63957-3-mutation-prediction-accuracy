@@ -10,6 +10,10 @@
 
 Bairakdar MD, Lee W, Giotti B, Kumar A, Stancl P, Wagenblast E, Hambardzumyan D, Polak P, Karlic R, Tsankov AM. "Learning the cellular origins across cancers using single-cell chromatin landscapes". *Nature Communications* 16, 8301 (2025). DOI: [10.1038/s41467-025-63957-3](https://doi.org/10.1038/s41467-025-63957-3). Europe PMC: [PMC12443996](https://europepmc.org/article/PMC/PMC12443996).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 The values are in `41467_2025_63957_MOESM12_ESM.xlsx`, sheet `Sup11a` (the article's "Source Data 2" file, MOESM12). The Results say: "we quantified SCOOP’s prediction accuracy for the same 6 cancer types at the bin level, analyzing the bins for which mutations were well predicted by the model (defined as “most-accurate”), and those for which mutations were not well predicted (defined as “under-” or “over-predicted”; Supplementary Fig. 11a ; Methods)" (Results). The legend of Supplementary Figure 11 (Supplementary Information file, not in the article XML) reads: "a) Scatter plot comparing the average number of observed versus predicted mutations across all bins for a given SCOOP model. Bins are categorized into 4 categories (Methods) as summarized in the top left."
@@ -163,7 +167,3 @@ cd rngdetect_replay_kit && python replay.py && Rscript replay.R
 ```
 
 **Funding stated** (Acknowledgements). "This project was funded by the Chan Zuckerberg Initiative (CZI) Data Insights Grant 2022-249299 to P.P., R.K., and A.M.T. This work was also supported in part by the Croatian National Science Foundation Project PREDI-COO (Project number: HRZZ IP-2019-04-9308) to P.S. and R.K and through the computational and data resources and staff expertise provided by Scientific Computing and Data at the Icahn School of Medicine at Mount Sinai and supported by the Clinical and Translational Science Awards (CTSA) grant UL1TR004419 from the National Center for Advancing Translational Sciences."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
